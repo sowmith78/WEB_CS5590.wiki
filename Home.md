@@ -1,9 +1,17 @@
  # Lab Assignment 1
 ## Index Page with various courses and semesters.
-
+### Master's Course Registration
 ![](https://github.com/sowmith78/WEB_CS5590/blob/master/Lab%20Asignments/assignment%201/Documentation/registration.png?raw=true)
-
+### Under Graduate Course Registration
 ![](https://github.com/sowmith78/WEB_CS5590/blob/master/Lab%20Asignments/assignment%201/Documentation/ug%20registration.png?raw=true)
+### Summer Course Registration
+![](https://github.com/sowmith78/WEB_CS5590/blob/master/Lab%20Asignments/assignment%201/Documentation/summer%20registration.png?raw=true)
+
+### Course Registration Page
+![](https://github.com/sowmith78/WEB_CS5590/blob/master/Lab%20Asignments/assignment%201/Documentation/algorithms.png?raw=true)
+
+### Registration Successful Pop-Up
+![](https://github.com/sowmith78/WEB_CS5590/blob/master/Lab%20Asignments/assignment%201/Documentation/algorithms%20successful.png?raw=true)
 
 
  
