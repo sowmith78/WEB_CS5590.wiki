@@ -9,4 +9,7 @@
 ## News Source
 ![](https://github.com/sowmith78/WEB_CS5590/blob/master/Lab%20Asignments/Lab%20Assignment%202/newsapp/Documentation/Screenshot%20(114).png?raw=true)
 
+## News Source 2
+![](https://github.com/sowmith78/WEB_CS5590/blob/master/Lab%20Asignments/Lab%20Assignment%202/newsapp/Documentation/Screenshot%20(115).png?raw=true)
+
 # Tic Tac Toe
