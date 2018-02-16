@@ -1,3 +1,12 @@
-# Tic Tac Toe
+# News App
 
-# BBC News
+## Index Page Login
+![](https://github.com/sowmith78/WEB_CS5590/blob/master/Lab%20Asignments/Lab%20Assignment%202/newsapp/Documentation/Screenshot%20(113).png?raw=true)
+
+## Registration Page
+![](https://github.com/sowmith78/WEB_CS5590/blob/master/Lab%20Asignments/Lab%20Assignment%202/newsapp/Documentation/Screenshot%20(117).png?raw=true)
+
+## News Source
+![](https://github.com/sowmith78/WEB_CS5590/blob/master/Lab%20Asignments/Lab%20Assignment%202/newsapp/Documentation/Screenshot%20(114).png?raw=true)
+
+# Tic Tac Toe
